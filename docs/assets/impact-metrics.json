@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:23:05.678Z",
+  "generatedAt": "2026-11-30T03:25:54.435Z",
   "appVersion": "0.5.7",
   "source": {
     "repository": "Guesswhat-Studio/Calabash",
@@ -14,10 +14,10 @@
     "releaseDownloads": 56,
     "desktopDownloads": 47,
     "latestReleaseDownloads": 15,
-    "githubRepoViews14d": 35,
-    "githubRepoVisitors14d": 26,
-    "githubClones14d": 197,
-    "githubUniqueCloners14d": 100
+    "githubRepoViews14d": 30,
+    "githubRepoVisitors14d": 24,
+    "githubClones14d": 202,
+    "githubUniqueCloners14d": 102
   },
   "web": {
     "githubPages": {
@@ -36,14 +36,9 @@
     "forks": 2,
     "openIssues": 12,
     "views14d": {
-      "count": 35,
-      "uniques": 26,
+      "count": 30,
+      "uniques": 24,
       "daily": [
-        {
-          "timestamp": "2026-11-14T00:00:00Z",
-          "count": 5,
-          "uniques": 3
-        },
         {
           "timestamp": "2026-11-15T00:00:00Z",
           "count": 1,
@@ -108,18 +103,18 @@
           "timestamp": "2026-11-27T00:00:00Z",
           "count": 3,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-11-28T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ]
     },
     "clones14d": {
-      "count": 197,
-      "uniques": 100,
+      "count": 202,
+      "uniques": 102,
       "daily": [
-        {
-          "timestamp": "2026-11-14T00:00:00Z",
-          "count": 6,
-          "uniques": 6
-        },
         {
           "timestamp": "2026-11-15T00:00:00Z",
           "count": 5,
@@ -184,22 +179,27 @@
           "timestamp": "2026-11-27T00:00:00Z",
           "count": 16,
           "uniques": 10
+        },
+        {
+          "timestamp": "2026-11-28T00:00:00Z",
+          "count": 11,
+          "uniques": 6
         }
       ]
     },
     "referrers14d": [
       {
         "referrer": "github.com",
-        "count": 7,
-        "uniques": 4
+        "count": 4,
+        "uniques": 3
       }
     ],
     "popularPaths14d": [
       {
         "path": "/Guesswhat-Studio/Calabash",
         "title": "Overview",
-        "count": 23,
-        "uniques": 20
+        "count": 19,
+        "uniques": 18
       },
       {
         "path": "/Guesswhat-Studio/Calabash/blob/main/README.pt-BR.md",
@@ -222,12 +222,6 @@
       {
         "path": "/Guesswhat-Studio/Calabash/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
         "title": "/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/Guesswhat-Studio/Calabash/issues",
-        "title": "/issues",
         "count": 1,
         "uniques": 1
       },
