@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:27:51.245Z",
+  "generatedAt": "2026-12-10T03:28:09.994Z",
   "appVersion": "0.5.7",
   "source": {
     "repository": "Guesswhat-Studio/Calabash",
@@ -14,10 +14,10 @@
     "releaseDownloads": 69,
     "desktopDownloads": 60,
     "latestReleaseDownloads": 16,
-    "githubRepoViews14d": 22,
-    "githubRepoVisitors14d": 17,
-    "githubClones14d": 239,
-    "githubUniqueCloners14d": 116
+    "githubRepoViews14d": 17,
+    "githubRepoVisitors14d": 14,
+    "githubClones14d": 225,
+    "githubUniqueCloners14d": 111
   },
   "web": {
     "githubPages": {
@@ -36,14 +36,9 @@
     "forks": 2,
     "openIssues": 12,
     "views14d": {
-      "count": 22,
-      "uniques": 17,
+      "count": 17,
+      "uniques": 14,
       "daily": [
-        {
-          "timestamp": "2026-11-24T00:00:00Z",
-          "count": 6,
-          "uniques": 4
-        },
         {
           "timestamp": "2026-11-25T00:00:00Z",
           "count": 3,
@@ -108,18 +103,18 @@
           "timestamp": "2026-12-07T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-08T00:00:00Z",
+          "count": 1,
+          "uniques": 1
         }
       ]
     },
     "clones14d": {
-      "count": 239,
-      "uniques": 116,
+      "count": 225,
+      "uniques": 111,
       "daily": [
-        {
-          "timestamp": "2026-11-24T00:00:00Z",
-          "count": 31,
-          "uniques": 19
-        },
         {
           "timestamp": "2026-11-25T00:00:00Z",
           "count": 16,
@@ -184,14 +179,19 @@
           "timestamp": "2026-12-07T00:00:00Z",
           "count": 48,
           "uniques": 13
+        },
+        {
+          "timestamp": "2026-12-08T00:00:00Z",
+          "count": 17,
+          "uniques": 13
         }
       ]
     },
     "referrers14d": [
       {
         "referrer": "github.com",
-        "count": 4,
-        "uniques": 3
+        "count": 3,
+        "uniques": 2
       },
       {
         "referrer": "Bing",
@@ -203,14 +203,8 @@
       {
         "path": "/Guesswhat-Studio/Calabash",
         "title": "Overview",
-        "count": 17,
-        "uniques": 14
-      },
-      {
-        "path": "/Guesswhat-Studio/Calabash/blob/main/docs/assets/calabash-demo.png",
-        "title": "/blob/main/docs/assets/calabash-demo.png",
-        "count": 2,
-        "uniques": 2
+        "count": 15,
+        "uniques": 12
       },
       {
         "path": "/Guesswhat-Studio/Calabash/blob/main/docs/CODE_SIGNING.md",
@@ -221,12 +215,6 @@
       {
         "path": "/Guesswhat-Studio/Calabash/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
         "title": "/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/Guesswhat-Studio/Calabash/tree/main",
-        "title": "/tree/main",
         "count": 1,
         "uniques": 1
       }
