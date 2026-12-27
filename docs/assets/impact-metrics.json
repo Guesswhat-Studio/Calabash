@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T03:20:45.166Z",
+  "generatedAt": "2026-12-27T03:22:23.807Z",
   "appVersion": "0.5.7",
   "source": {
     "repository": "Guesswhat-Studio/Calabash",
@@ -14,10 +14,10 @@
     "releaseDownloads": 69,
     "desktopDownloads": 60,
     "latestReleaseDownloads": 16,
-    "githubRepoViews14d": 19,
+    "githubRepoViews14d": 18,
     "githubRepoVisitors14d": 14,
-    "githubClones14d": 221,
-    "githubUniqueCloners14d": 115
+    "githubClones14d": 219,
+    "githubUniqueCloners14d": 117
   },
   "web": {
     "githubPages": {
@@ -36,14 +36,9 @@
     "forks": 2,
     "openIssues": 12,
     "views14d": {
-      "count": 19,
+      "count": 18,
       "uniques": 14,
       "daily": [
-        {
-          "timestamp": "2026-12-11T00:00:00Z",
-          "count": 1,
-          "uniques": 1
-        },
         {
           "timestamp": "2026-12-12T00:00:00Z",
           "count": 3,
@@ -108,18 +103,18 @@
           "timestamp": "2026-12-24T00:00:00Z",
           "count": 5,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-25T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ]
     },
     "clones14d": {
-      "count": 221,
-      "uniques": 115,
+      "count": 219,
+      "uniques": 117,
       "daily": [
-        {
-          "timestamp": "2026-12-11T00:00:00Z",
-          "count": 10,
-          "uniques": 8
-        },
         {
           "timestamp": "2026-12-12T00:00:00Z",
           "count": 7,
@@ -184,6 +179,11 @@
           "timestamp": "2026-12-24T00:00:00Z",
           "count": 13,
           "uniques": 9
+        },
+        {
+          "timestamp": "2026-12-25T00:00:00Z",
+          "count": 8,
+          "uniques": 8
         }
       ]
     },
@@ -204,12 +204,6 @@
       {
         "path": "/Guesswhat-Studio/Calabash/blob/main/docs/CODE_SIGNING.md",
         "title": "/blob/main/docs/CODE_SIGNING.md",
-        "count": 2,
-        "uniques": 2
-      },
-      {
-        "path": "/Guesswhat-Studio/Calabash/issues",
-        "title": "/issues",
         "count": 2,
         "uniques": 2
       },
@@ -240,6 +234,12 @@
       {
         "path": "/Guesswhat-Studio/Calabash/discussions",
         "title": "/discussions",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Guesswhat-Studio/Calabash/issues",
+        "title": "/issues",
         "count": 1,
         "uniques": 1
       },
