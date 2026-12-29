@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T03:23:59.992Z",
+  "generatedAt": "2026-12-29T03:29:34.081Z",
   "appVersion": "0.5.7",
   "source": {
     "repository": "Guesswhat-Studio/Calabash",
@@ -14,10 +14,10 @@
     "releaseDownloads": 69,
     "desktopDownloads": 60,
     "latestReleaseDownloads": 16,
-    "githubRepoViews14d": 16,
-    "githubRepoVisitors14d": 13,
-    "githubClones14d": 236,
-    "githubUniqueCloners14d": 124
+    "githubRepoViews14d": 15,
+    "githubRepoVisitors14d": 12,
+    "githubClones14d": 239,
+    "githubUniqueCloners14d": 127
   },
   "web": {
     "githubPages": {
@@ -36,14 +36,9 @@
     "forks": 2,
     "openIssues": 12,
     "views14d": {
-      "count": 16,
-      "uniques": 13,
+      "count": 15,
+      "uniques": 12,
       "daily": [
-        {
-          "timestamp": "2026-12-13T00:00:00Z",
-          "count": 1,
-          "uniques": 1
-        },
         {
           "timestamp": "2026-12-14T00:00:00Z",
           "count": 0,
@@ -108,18 +103,18 @@
           "timestamp": "2026-12-26T00:00:00Z",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-27T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ]
     },
     "clones14d": {
-      "count": 236,
-      "uniques": 124,
+      "count": 239,
+      "uniques": 127,
       "daily": [
-        {
-          "timestamp": "2026-12-13T00:00:00Z",
-          "count": 10,
-          "uniques": 8
-        },
         {
           "timestamp": "2026-12-14T00:00:00Z",
           "count": 24,
@@ -184,6 +179,11 @@
           "timestamp": "2026-12-26T00:00:00Z",
           "count": 24,
           "uniques": 16
+        },
+        {
+          "timestamp": "2026-12-27T00:00:00Z",
+          "count": 13,
+          "uniques": 12
         }
       ]
     },
@@ -222,12 +222,6 @@
       {
         "path": "/Guesswhat-Studio/Calabash/blob/main/docs/assets/calabash-demo.png",
         "title": "/blob/main/docs/assets/calabash-demo.png",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/Guesswhat-Studio/Calabash/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
-        "title": "/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
         "count": 1,
         "uniques": 1
       },
