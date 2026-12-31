@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:22:46.555Z",
+  "generatedAt": "2026-12-31T03:22:32.066Z",
   "appVersion": "0.5.7",
   "source": {
     "repository": "Guesswhat-Studio/Calabash",
@@ -14,10 +14,10 @@
     "releaseDownloads": 69,
     "desktopDownloads": 60,
     "latestReleaseDownloads": 16,
-    "githubRepoViews14d": 17,
-    "githubRepoVisitors14d": 14,
-    "githubClones14d": 228,
-    "githubUniqueCloners14d": 120
+    "githubRepoViews14d": 16,
+    "githubRepoVisitors14d": 13,
+    "githubClones14d": 237,
+    "githubUniqueCloners14d": 125
   },
   "web": {
     "githubPages": {
@@ -36,14 +36,9 @@
     "forks": 2,
     "openIssues": 12,
     "views14d": {
-      "count": 17,
-      "uniques": 14,
+      "count": 16,
+      "uniques": 13,
       "daily": [
-        {
-          "timestamp": "2026-12-15T00:00:00Z",
-          "count": 1,
-          "uniques": 1
-        },
         {
           "timestamp": "2026-12-16T00:00:00Z",
           "count": 2,
@@ -108,18 +103,18 @@
           "timestamp": "2026-12-28T00:00:00Z",
           "count": 2,
           "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-29T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ]
     },
     "clones14d": {
-      "count": 228,
-      "uniques": 120,
+      "count": 237,
+      "uniques": 125,
       "daily": [
-        {
-          "timestamp": "2026-12-15T00:00:00Z",
-          "count": 10,
-          "uniques": 8
-        },
         {
           "timestamp": "2026-12-16T00:00:00Z",
           "count": 19,
@@ -184,14 +179,19 @@
           "timestamp": "2026-12-28T00:00:00Z",
           "count": 13,
           "uniques": 11
+        },
+        {
+          "timestamp": "2026-12-29T00:00:00Z",
+          "count": 19,
+          "uniques": 14
         }
       ]
     },
     "referrers14d": [
       {
         "referrer": "github.com",
-        "count": 3,
-        "uniques": 3
+        "count": 2,
+        "uniques": 2
       }
     ],
     "popularPaths14d": [
@@ -228,12 +228,6 @@
       {
         "path": "/Guesswhat-Studio/Calabash/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
         "title": "/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
-        "count": 1,
-        "uniques": 1
-      },
-      {
-        "path": "/Guesswhat-Studio/Calabash/issues",
-        "title": "/issues",
         "count": 1,
         "uniques": 1
       },
