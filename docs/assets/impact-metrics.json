@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:24:10.114Z",
+  "generatedAt": "2027-01-02T03:20:44.551Z",
   "appVersion": "0.5.7",
   "source": {
     "repository": "Guesswhat-Studio/Calabash",
@@ -14,10 +14,10 @@
     "releaseDownloads": 69,
     "desktopDownloads": 60,
     "latestReleaseDownloads": 16,
-    "githubRepoViews14d": 17,
-    "githubRepoVisitors14d": 12,
-    "githubClones14d": 240,
-    "githubUniqueCloners14d": 128
+    "githubRepoViews14d": 20,
+    "githubRepoVisitors14d": 13,
+    "githubClones14d": 234,
+    "githubUniqueCloners14d": 127
   },
   "web": {
     "githubPages": {
@@ -36,14 +36,9 @@
     "forks": 2,
     "openIssues": 12,
     "views14d": {
-      "count": 17,
-      "uniques": 12,
+      "count": 20,
+      "uniques": 13,
       "daily": [
-        {
-          "timestamp": "2026-12-17T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
         {
           "timestamp": "2026-12-18T00:00:00Z",
           "count": 1,
@@ -108,18 +103,18 @@
           "timestamp": "2026-12-30T00:00:00Z",
           "count": 3,
           "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-31T00:00:00Z",
+          "count": 3,
+          "uniques": 1
         }
       ]
     },
     "clones14d": {
-      "count": 240,
-      "uniques": 128,
+      "count": 234,
+      "uniques": 127,
       "daily": [
-        {
-          "timestamp": "2026-12-17T00:00:00Z",
-          "count": 26,
-          "uniques": 17
-        },
         {
           "timestamp": "2026-12-18T00:00:00Z",
           "count": 16,
@@ -184,14 +179,19 @@
           "timestamp": "2026-12-30T00:00:00Z",
           "count": 22,
           "uniques": 16
+        },
+        {
+          "timestamp": "2026-12-31T00:00:00Z",
+          "count": 20,
+          "uniques": 14
         }
       ]
     },
     "referrers14d": [
       {
         "referrer": "github.com",
-        "count": 2,
-        "uniques": 2
+        "count": 4,
+        "uniques": 3
       },
       {
         "referrer": "chatgpt.com",
@@ -203,8 +203,8 @@
       {
         "path": "/Guesswhat-Studio/Calabash",
         "title": "Overview",
-        "count": 9,
-        "uniques": 8
+        "count": 11,
+        "uniques": 9
       },
       {
         "path": "/Guesswhat-Studio/Calabash/blob/main/docs/CODE_SIGNING.md",
@@ -233,6 +233,12 @@
       {
         "path": "/Guesswhat-Studio/Calabash/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
         "title": "/commit/8bb7d5e1deaae962f02cc22ffec18393507f4534",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/Guesswhat-Studio/Calabash/commits",
+        "title": "/commits",
         "count": 1,
         "uniques": 1
       },
